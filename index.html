@@ -2,72 +2,247 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aleksandre's Website</title>
-    
-    <!-- import the font from Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="style.css">
-
-    <meta 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aleksandre Bit-Suleiman</title>
+    <meta
         name="description"
-        content="This is a personal website of Aleksandre Bit-Suleiman, a curious and innovative Computer Science major studying at The American University of Paris..."
+        content="Aleksandre Bit-Suleiman — CS undergrad at The American University of Paris. Java, C#, AI tooling, and shipped student products."
     />
-    
+    <meta name="theme-color" content="#E8EEF2" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <nav class="navbar">
-        <a href="#" class="logo">&lt;/&gt;</a>
-        <div class="nav-links">
-            <a href="#about_me" class="btn">About</a> 
-            <a href="#projects" class="btn">Portfolio</a>
-            <a href="#contact" class="btn btn-primary">Contact</a>
+    <header class="site-header">
+        <a href="#" class="logo" aria-label="Home">ABS</a>
+        <nav class="nav" aria-label="Primary">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact" class="nav-cta">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" aria-labelledby="hero-name">
+        <div class="hero-inner">
+            <p class="hero-kicker">Paris · CS undergraduate · Java &amp; AI</p>
+            <h1 id="hero-name">Aleksandre Bit-Suleiman</h1>
+            <p class="hero-lede">
+                Building useful software at The American University of Paris —
+                from a campus French AI tutor to StudyFocus, a study app shipped with a four-person team.
+            </p>
+            <div class="hero-actions">
+                <a class="btn btn-solid" href="#projects">See projects</a>
+                <a class="btn btn-ghost" href="#contact">Get in touch</a>
+            </div>
         </div>
-    </nav>
-
-    <section class="hero">
-        <h1>Aleksandre <span class="highlight">Bit-Suleiman</span></h1>
-        <p id="info-paragraph">A curious and innovative BSc Computer Science student</p>
     </section>
 
-    <main>
-        <section id="about_me">
-            <h2>About Me</h2>
-            <p>Hello! I'm Aleksandre, a passionate Computer Science student from Tbilisi, Georgia; currently studying in Paris, France.</p>
-            <p>Welcome to my personal website, where you can find my portfolio, projects, contact information and socials!</p>
-            <p>I have been interested in the field of technology since I was 10 years old. My goal is to connect and work with like-minded individuals in this ever changing field.</p>
+    <main id="main">
+        <section id="about" class="section" aria-labelledby="about-title">
+            <h2 id="about-title">About</h2>
+            <div class="prose">
+                <p>
+                    I’m Aleksandre — originally from Tbilisi, Georgia, now studying Computer Science
+                    at The American University of Paris (BSc, since 2024). I care about clean code,
+                    practical AI, and products that students actually use.
+                </p>
+                <p>
+                    Right now I’m an AI / Software Engineering Intern on Chat LROW, AUP’s campus
+                    French tutoring pilot, and Product Owner + DevOps on StudyFocus. Outside class
+                    I co-founded AUP’s AI Club and help run workshops for 20+ members.
+                </p>
+                <p>
+                    Languages I speak: English, Georgian, Russian, and beginner French.
+                    Coursework I’ve enjoyed most so far includes data structures, algorithms,
+                    object-oriented design, and databases.
+                </p>
+            </div>
+
+            <dl class="fact-row" aria-label="Quick facts">
+                <div>
+                    <dt>School</dt>
+                    <dd>American University of Paris</dd>
+                </div>
+                <div>
+                    <dt>GPA</dt>
+                    <dd>3.96 / 4 · Provost’s List</dd>
+                </div>
+                <div>
+                    <dt>Looking for</dt>
+                    <dd>Internships &amp; junior roles</dd>
+                </div>
+            </dl>
         </section>
-        
-        <section id="projects">
-            <h2>My Projects</h2>
-            <p>Here are some of the projects I have worked on. Click a project to view it on GitHub.</p>
-            <div class="projects-grid">
-                <a href="https://github.com/aleksandrebs/alexbspersonalwebsite" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Personal Website</a>
-                <a href="https://github.com/aleksandrebs/gradecalculatorsolution" target="_blank" rel="noopener noreferrer" class="btn btn-outline">IB Student Report Generator</a>
-                <a href="https://github.com/aleksandrebs/Hive-Mini" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Hive-Mini</a>
-                <a href="https://bitsuboa.itch.io/swishy-fish" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Swishy Fish</a>
+
+        <section id="experience" class="section" aria-labelledby="experience-title">
+            <h2 id="experience-title">Experience</h2>
+            <p class="section-note">Where I’ve been putting the work in lately.</p>
+
+            <ul class="entry-list">
+                <li class="entry">
+                    <div class="entry-top">
+                        <h3>AI / Software Engineering Intern — Chat LROW</h3>
+                        <p class="entry-meta">The American University of Paris · Sep 2026 – Present</p>
+                    </div>
+                    <ul class="entry-points">
+                        <li>Built a locally hosted French AI tutor (Open WebUI, llama.cpp, Gemma) on a CPU-only server under AUP privacy rules.</li>
+                        <li>Added a Python Grammalecte pre-check so grammar issues get flagged before the model replies.</li>
+                        <li>Tuned prompts and inference settings for faster, more reliable French-first corrections.</li>
+                        <li>Worked with AUP IT to launch the campus HTTPS pilot at chatlrow.aup.edu.</li>
+                    </ul>
+                </li>
+                <li class="entry">
+                    <div class="entry-top">
+                        <h3>Product Owner &amp; DevOps — StudyFocus</h3>
+                        <p class="entry-meta">Team of four · React Native, Expo, FastAPI · Fall 2026</p>
+                    </div>
+                    <ul class="entry-points">
+                        <li>Running Scrum for the team: user stories, backlog grooming, sprint planning, and stand-ups.</li>
+                        <li>Owning Git workflow, builds, and deployment for the mobile app and FastAPI backend.</li>
+                        <li>Shaped requirements from student interviews; planning a usability test before delivery.</li>
+                    </ul>
+                </li>
+                <li class="entry">
+                    <div class="entry-top">
+                        <h3>Co-Founder &amp; Treasurer — AI Club</h3>
+                        <p class="entry-meta">The American University of Paris</p>
+                    </div>
+                    <ul class="entry-points">
+                        <li>Helped grow the club to 20+ active members with workshops, guest talks, and debates on AI.</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <section id="projects" class="section" aria-labelledby="projects-title">
+            <h2 id="projects-title">Projects</h2>
+            <p class="section-note">Selected work — live demos and repos where they exist.</p>
+
+            <ul class="project-list">
+                <li>
+                    <a href="https://aup-productivity-web.vercel.app/" target="_blank" rel="noopener noreferrer">
+                        <span class="project-name">StudyFocus</span>
+                        <span class="project-desc">Focus timers, streaks, friends, and leaderboards for students. React Native + FastAPI; I’m Product Owner and DevOps on the team.</span>
+                        <span class="project-tech">React Native · Expo · FastAPI · PostgreSQL</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/aleksandrebs/chatlrow" target="_blank" rel="noopener noreferrer">
+                        <span class="project-name">Chat LROW</span>
+                        <span class="project-desc">Campus French LLM tutor with grammar pre-checks and privacy-first local hosting for AUP students.</span>
+                        <span class="project-tech">Python · llama.cpp · Open WebUI · Gemma</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/aleksandrebs/llm-from-scratch" target="_blank" rel="noopener noreferrer">
+                        <span class="project-name">LLM from Scratch</span>
+                        <span class="project-desc">GPT-style model built in PyTorch — tokenization, transformers, pretraining, and fine-tuning.</span>
+                        <span class="project-tech">Python · PyTorch</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/aleksandrebs/gradecalculatorsolution" target="_blank" rel="noopener noreferrer">
+                        <span class="project-name">Student Grade Manager</span>
+                        <span class="project-desc">Java Swing tool for an IB coordinator — generates PDF transcripts for 30+ students in seconds. Built for my IB CS Internal Assessment.</span>
+                        <span class="project-tech">Java · Swing</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/aleksandrebs/JavaParkingAPI" target="_blank" rel="noopener noreferrer">
+                        <span class="project-name">Java Parking API</span>
+                        <span class="project-desc">REST-style parking service written in Java.</span>
+                        <span class="project-tech">Java · REST</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/aleksandrebs/Hive-Mini" target="_blank" rel="noopener noreferrer">
+                        <span class="project-name">Hive Mini</span>
+                        <span class="project-desc">Unity mobile game with rule-based AI, state machines, and in-game economy systems.</span>
+                        <span class="project-tech">C# · Unity</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://bitsuboa.itch.io/swishy-fish" target="_blank" rel="noopener noreferrer">
+                        <span class="project-name">Swishy Fish</span>
+                        <span class="project-desc">Published mobile game on itch.io — short, playable, and built in Unity.</span>
+                        <span class="project-tech">C# · Unity</span>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/aleksandrebs/alexbspersonalwebsite" target="_blank" rel="noopener noreferrer">
+                        <span class="project-name">This website</span>
+                        <span class="project-desc">Personal portfolio kept intentionally light — semantic HTML and modern CSS, no framework tax.</span>
+                        <span class="project-tech">HTML · CSS</span>
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <section id="skills" class="section" aria-labelledby="skills-title">
+            <h2 id="skills-title">Skills</h2>
+            <p class="section-note">What I reach for most often.</p>
+
+            <div class="skill-grid">
+                <div>
+                    <h3>Languages</h3>
+                    <p>Java, C#, JavaScript, Python, SQL</p>
+                </div>
+                <div>
+                    <h3>Frameworks</h3>
+                    <p>React Native, Expo, FastAPI, ASP.NET Core, .NET 6, JavaFX, Swing, Unity</p>
+                </div>
+                <div>
+                    <h3>Data &amp; APIs</h3>
+                    <p>PostgreSQL, Entity Framework, REST, OOP, dependency injection, unit testing</p>
+                </div>
+                <div>
+                    <h3>AI tooling</h3>
+                    <p>llama.cpp, Open WebUI, Gemma, Grammalecte, prompt engineering</p>
+                </div>
+                <div>
+                    <h3>Workflow</h3>
+                    <p>Git, GitHub, Maven, Agile / Scrum, VS Code, Visual Studio</p>
+                </div>
+                <div>
+                    <h3>Learning next</h3>
+                    <p>Spring Boot, Angular</p>
+                </div>
             </div>
         </section>
 
-        <section id="contact">
-            <h2>Get In Touch</h2>
-            <p>I am currently open to internship opportunities.</p>
-            <ul>
-                <li><a href="mailto:a.bitsuleiman@gmail.com" class="btn btn-primary">Email Me</a></li>
-                <li><a href="https://github.com/aleksandrebs" target="_blank" class="btn btn-outline">GitHub</a></li>
-                <li><a href="https://www.linkedin.com/in/alexandre-bit-suleiman-5554662a8" target="_blank" class="btn btn-outline">LinkedIn</a></li>
+        <section id="contact" class="section" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact</h2>
+            <p class="section-note">
+                Open to internships and junior software roles. Happy to chat about AI tooling,
+                Java backends, or student product work.
+            </p>
+
+            <ul class="contact-list">
+                <li>
+                    <a href="mailto:a.bitsuleiman@gmail.com">a.bitsuleiman@gmail.com</a>
+                </li>
+                <li>
+                    <a href="https://github.com/aleksandrebs" target="_blank" rel="noopener noreferrer">github.com/aleksandrebs</a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/in/aleksandrebs/" target="_blank" rel="noopener noreferrer">linkedin.com/in/aleksandrebs</a>
+                </li>
             </ul>
         </section>
     </main>
 
-    <footer>
-        <p>Aleksandre Bit-Suleiman 2026</p>
+    <footer class="site-footer">
+        <p>© 2026 Aleksandre Bit-Suleiman · Paris</p>
     </footer>
-
 </body>
 </html>
