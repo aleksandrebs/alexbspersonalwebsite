@@ -10,15 +10,20 @@ Desktop.ini
 *.swo
 *~
 
-# local agent / AI tooling
+# local agent / AI tooling (never commit)
 .agents/
+.agent/
 .cursor/
 .claude/
 .codex/
+.gemini/
+.github/agents/
 .mwgrc
 AGENTS.md
 CLAUDE.md
+GEMINI.md
 skills-lock.json
+.skills/
 
 # dependencies / build (if added later)
 node_modules/

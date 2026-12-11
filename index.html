@@ -9,6 +9,20 @@
         content="Aleksandre Bit-Suleiman — CS undergrad at The American University of Paris. Java, C#, AI tooling, and shipped student products."
     />
     <meta name="theme-color" content="#E8EEF2" />
+    <meta name="author" content="Aleksandre Bit-Suleiman" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Aleksandre Bit-Suleiman" />
+    <meta
+        property="og:description"
+        content="CS undergrad at The American University of Paris — Java, C#, AI tooling, and shipped student products."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Aleksandre Bit-Suleiman" />
+    <meta
+        name="twitter:description"
+        content="CS undergrad at The American University of Paris — Java, C#, AI tooling, and shipped student products."
+    />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,9 +34,10 @@
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
+    <div class="sticky-sentinel" data-sticky-sentinel aria-hidden="true"></div>
 
     <header class="site-header">
-        <a href="#" class="logo" aria-label="Home">ABS</a>
+        <a href="#" class="logo" aria-label="Home" translate="no">ABS</a>
         <nav class="nav" aria-label="Primary">
             <a href="#about">About</a>
             <a href="#experience">Experience</a>
@@ -34,11 +49,11 @@
 
     <section class="hero" aria-labelledby="hero-name">
         <div class="hero-inner">
-            <p class="hero-kicker">Paris · CS undergraduate · Java &amp; AI</p>
-            <h1 id="hero-name">Aleksandre Bit-Suleiman</h1>
+            <p class="hero-kicker">Paris · CS undergraduate</p>
+            <h1 id="hero-name" translate="no">Aleksandre Bit-Suleiman</h1>
             <p class="hero-lede">
-                Building useful software at The American University of Paris —
-                from a campus French AI tutor to StudyFocus, a study app shipped with a four-person team.
+                Building useful software — from a campus French AI tutor to StudyFocus,
+                a study app shipped with a four-person team.
             </p>
             <div class="hero-actions">
                 <a class="btn btn-solid" href="#projects">See projects</a>
@@ -48,7 +63,7 @@
     </section>
 
     <main id="main">
-        <section id="about" class="section" aria-labelledby="about-title">
+        <section id="about" class="section" aria-labelledby="about-title" tabindex="-1">
             <h2 id="about-title">About</h2>
             <div class="prose">
                 <p>
@@ -84,7 +99,7 @@
             </dl>
         </section>
 
-        <section id="experience" class="section" aria-labelledby="experience-title">
+        <section id="experience" class="section" aria-labelledby="experience-title" tabindex="-1">
             <h2 id="experience-title">Experience</h2>
             <p class="section-note">Where I’ve been putting the work in lately.</p>
 
@@ -124,7 +139,7 @@
             </ul>
         </section>
 
-        <section id="projects" class="section" aria-labelledby="projects-title">
+        <section id="projects" class="section" aria-labelledby="projects-title" tabindex="-1">
             <h2 id="projects-title">Projects</h2>
             <p class="section-note">Selected work — live demos and repos where they exist.</p>
 
@@ -134,6 +149,7 @@
                         <span class="project-name">StudyFocus</span>
                         <span class="project-desc">Focus timers, streaks, friends, and leaderboards for students. React Native + FastAPI; I’m Product Owner and DevOps on the team.</span>
                         <span class="project-tech">React Native · Expo · FastAPI · PostgreSQL</span>
+                        <span class="visually-hidden">(opens in a new tab)</span>
                     </a>
                 </li>
                 <li>
@@ -141,6 +157,7 @@
                         <span class="project-name">Chat LROW</span>
                         <span class="project-desc">Campus French LLM tutor with grammar pre-checks and privacy-first local hosting for AUP students.</span>
                         <span class="project-tech">Python · llama.cpp · Open WebUI · Gemma</span>
+                        <span class="visually-hidden">(opens in a new tab)</span>
                     </a>
                 </li>
                 <li>
@@ -148,6 +165,7 @@
                         <span class="project-name">LLM from Scratch</span>
                         <span class="project-desc">GPT-style model built in PyTorch — tokenization, transformers, pretraining, and fine-tuning.</span>
                         <span class="project-tech">Python · PyTorch</span>
+                        <span class="visually-hidden">(opens in a new tab)</span>
                     </a>
                 </li>
                 <li>
@@ -155,6 +173,7 @@
                         <span class="project-name">Student Grade Manager</span>
                         <span class="project-desc">Java Swing tool for an IB coordinator — generates PDF transcripts for 30+ students in seconds. Built for my IB CS Internal Assessment.</span>
                         <span class="project-tech">Java · Swing</span>
+                        <span class="visually-hidden">(opens in a new tab)</span>
                     </a>
                 </li>
                 <li>
@@ -162,6 +181,7 @@
                         <span class="project-name">Java Parking API</span>
                         <span class="project-desc">REST-style parking service written in Java.</span>
                         <span class="project-tech">Java · REST</span>
+                        <span class="visually-hidden">(opens in a new tab)</span>
                     </a>
                 </li>
                 <li>
@@ -169,6 +189,7 @@
                         <span class="project-name">Hive Mini</span>
                         <span class="project-desc">Unity mobile game with rule-based AI, state machines, and in-game economy systems.</span>
                         <span class="project-tech">C# · Unity</span>
+                        <span class="visually-hidden">(opens in a new tab)</span>
                     </a>
                 </li>
                 <li>
@@ -176,6 +197,7 @@
                         <span class="project-name">Swishy Fish</span>
                         <span class="project-desc">Published mobile game on itch.io — short, playable, and built in Unity.</span>
                         <span class="project-tech">C# · Unity</span>
+                        <span class="visually-hidden">(opens in a new tab)</span>
                     </a>
                 </li>
                 <li>
@@ -183,12 +205,13 @@
                         <span class="project-name">This website</span>
                         <span class="project-desc">Personal portfolio kept intentionally light — semantic HTML and modern CSS, no framework tax.</span>
                         <span class="project-tech">HTML · CSS</span>
+                        <span class="visually-hidden">(opens in a new tab)</span>
                     </a>
                 </li>
             </ul>
         </section>
 
-        <section id="skills" class="section" aria-labelledby="skills-title">
+        <section id="skills" class="section" aria-labelledby="skills-title" tabindex="-1">
             <h2 id="skills-title">Skills</h2>
             <p class="section-note">What I reach for most often.</p>
 
@@ -220,7 +243,7 @@
             </div>
         </section>
 
-        <section id="contact" class="section" aria-labelledby="contact-title">
+        <section id="contact" class="section" aria-labelledby="contact-title" tabindex="-1">
             <h2 id="contact-title">Contact</h2>
             <p class="section-note">
                 Open to internships and junior software roles. Happy to chat about AI tooling,
@@ -232,17 +255,25 @@
                     <a href="mailto:a.bitsuleiman@gmail.com">a.bitsuleiman@gmail.com</a>
                 </li>
                 <li>
-                    <a href="https://github.com/aleksandrebs" target="_blank" rel="noopener noreferrer">github.com/aleksandrebs</a>
+                    <a href="https://github.com/aleksandrebs" target="_blank" rel="noopener noreferrer">
+                        github.com/aleksandrebs
+                        <span class="visually-hidden">(opens in a new tab)</span>
+                    </a>
                 </li>
                 <li>
-                    <a href="https://www.linkedin.com/in/aleksandrebs/" target="_blank" rel="noopener noreferrer">linkedin.com/in/aleksandrebs</a>
+                    <a href="https://www.linkedin.com/in/aleksandrebs/" target="_blank" rel="noopener noreferrer">
+                        linkedin.com/in/aleksandrebs
+                        <span class="visually-hidden">(opens in a new tab)</span>
+                    </a>
                 </li>
             </ul>
         </section>
     </main>
 
     <footer class="site-footer">
-        <p>© 2026 Aleksandre Bit-Suleiman · Paris</p>
+        <p>© 2026 <span translate="no">Aleksandre Bit-Suleiman</span> · Paris</p>
     </footer>
+
+    <script type="module" src="assets/js/site.js"></script>
 </body>
 </html>
